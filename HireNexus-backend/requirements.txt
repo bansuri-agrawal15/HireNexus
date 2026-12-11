@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pymongo
+pydantic-settings
+python-dotenv
+pwdlib[argon2]
+PyJWT[crypto]
+email-validator
+python-multipart
+pymupdf
+python-docx
